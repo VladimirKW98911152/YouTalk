@@ -1,0 +1,532 @@
+.main--article {
+    background: #FFFFFF;
+    min-height: calc(100vh - 140px);
+}
+
+.container--article {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.breadcrumbs {
+    margin-top: 76px;
+    padding: 16px 0;
+    border-bottom: 1px solid #EFF5FB;
+}
+
+.breadcrumbs__list {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.breadcrumbs__item {
+    display: flex;
+    align-items: center;
+}
+
+.breadcrumbs__link {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    color: rgba(51, 51, 51, 0.7);
+    text-decoration: none;
+}
+
+.breadcrumbs__link--current {
+    color: #333333;
+}
+
+.breadcrumbs__separator {
+    margin: 0 8px;
+    color: rgba(51, 51, 51, 0.7);
+}
+
+/* Макет статьи */
+.article-layout {
+    display: grid;
+    grid-template-columns: 1fr 282px;
+    gap: 48px;
+    margin-top: 24px;
+    margin-bottom: 80px;
+}
+
+.article {
+    max-width: 690px;
+}
+
+.article__header {
+    margin-bottom: 40px;
+}
+
+.article__meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.article__tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 8px;
+    background: #F3F7FE;
+    border-radius: 6px;
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 130%;
+    color: #2963A3;
+}
+
+.article__tag-icon {
+    margin-right: 4px;
+}
+
+.article__date {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #494949;
+}
+
+.article__title {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+    color: #333333;
+    margin: 0 0 24px 0;
+}
+
+.article__author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.article__author-photo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.article__author-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.article__author-name {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #494949;
+    margin: 0;
+}
+
+.article__author-role {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    color: #A2A7B1;
+    margin: 0;
+}
+
+.article__hero {
+    margin-bottom: 40px;
+    width: 690px;
+    height: 331px;
+    background: #f0f0f0;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.article__hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.article__content {
+    font-family: 'Montserrat', sans-serif;
+    color: #333333;
+}
+
+.article__section {
+    margin-bottom: 40px;
+}
+
+.article__subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    color: #333333;
+    margin: 0 0 16px 0;
+}
+
+.article__content p {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    margin: 0 0 16px 0;
+}
+
+.article__list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 16px 0;
+}
+
+.article__list--numbered {
+    counter-reset: item;
+}
+
+.article__list--numbered li {
+    counter-increment: item;
+    margin-bottom: 20px;
+    position: relative;
+    padding-left: 32px;
+}
+
+.article__list--numbered li::before {
+    content: counter(item) ".";
+    position: absolute;
+    left: 0;
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    color: #03B2A5;
+}
+
+.article__list--bulleted {
+    margin-bottom: 24px;
+}
+
+.article__list--bulleted li {
+    position: relative;
+    padding-left: 32px;
+    margin-bottom: 12px;
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.article__list--bulleted li::before {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 8px;
+    width: 8px;
+    height: 8px;
+    background: #03B2A5;
+    border-radius: 50%;
+}
+
+.article__tips {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.article__tip {
+    background: #FEFAEC;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.article__tip-title {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333333;
+    margin: 0 0 8px 0;
+}
+
+.article__quote {
+    background: #F3F7FE;
+    border-radius: 16px;
+    padding: 24px;
+    margin: 24px 0;
+    border-left: 4px solid #2963A3;
+}
+
+.article__quote p {
+    font-family: 'Montserrat', sans-serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333333;
+    margin: 0 0 8px 0;
+}
+
+.article__quote cite {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #494949;
+}
+
+.article__footer {
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px solid #DEDEDE;
+}
+
+.article__tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.article__footer-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 8px;
+    background: rgba(3, 178, 165, 0.1);
+    border-radius: 6px;
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #2963A3;
+}
+
+.article__footer-tag-icon {
+    margin-right: 4px;
+}
+
+.article__actions {
+    display: flex;
+    gap: 12px;
+}
+
+.article__share,
+.article__save {
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 20px;
+    cursor: pointer;
+    border: none;
+}
+
+.article__share {
+    background: #E3F5F5;
+    color: #03B2A5;
+}
+
+.article__save {
+    background: #35B3A9;
+    color: #FFFFFF;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.sidebar__section {
+    background: #FFFFFF;
+    border: 1px solid #DEDEDE;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0px 30px 50px #EFF5FB;
+}
+
+.sidebar__title {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333333;
+    margin: 0 0 16px 0;
+}
+
+.sidebar__author {
+    display: flex;
+    gap: 12px;
+}
+
+.sidebar__author-photo {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.sidebar__author-info {
+    flex: 1;
+}
+
+.sidebar__author-name {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 28px;
+    color: #333333;
+    margin: 0 0 4px 0;
+}
+
+.sidebar__author-bio {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #333333;
+    margin: 0;
+}
+
+.sidebar__articles {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.sidebar__article {
+    padding-bottom: 16px;
+    border-bottom: 1px solid #DEDEDE;
+}
+
+.sidebar__article:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.sidebar__article-title {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    margin: 0 0 4px 0;
+}
+
+.sidebar__article-link {
+    color: #333333;
+    text-decoration: none;
+}
+
+.sidebar__article-link:hover {
+    text-decoration: underline;
+}
+
+.sidebar__article-date {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #A2A7B1;
+}
+
+.sidebar__text {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #333333;
+    margin: 0 0 16px 0;
+}
+
+.sidebar__form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar__input {
+    padding: 12px 16px;
+    border: 1px solid #DEDEDE;
+    border-radius: 4px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.sidebar__input::placeholder {
+    color: #A2A7B1;
+}
+
+.sidebar__button {
+    width: 100%;
+    padding: 12px 16px;
+    background: #35B3A9;
+    border-radius: 4px;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+@media (max-width: 1200px) {
+    .article-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .sidebar {
+        max-width: 690px;
+    }
+}
+
+@media (max-width: 768px) {
+    .article__title {
+        font-size: 32px;
+        line-height: 40px;
+    }
+    
+    .article__hero {
+        width: 100%;
+        height: 240px;
+    }
+    
+    .article__actions {
+        flex-direction: column;
+    }
+    
+    .article__share,
+    .article__save {
+        width: 100%;
+    }
+}
